@@ -4,8 +4,13 @@
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-18-4169E1?logo=postgresql&logoColor=white)
 ![SQL%20Server](https://img.shields.io/badge/SQL%20Server-2025-CC2927?logo=microsoft&logoColor=white)
 ![Status](https://img.shields.io/badge/Estado-Activo-2EA44F)
+![License](https://img.shields.io/badge/Licencia-MIT-blue)
 
 Base de datos de ejemplo Pampero, adaptación en español del clásico esquema Northwind.
+
+## Licencia
+
+Este proyecto se distribuye bajo la licencia [MIT](LICENSE).
 
 ## Diagrama de tablas
 
